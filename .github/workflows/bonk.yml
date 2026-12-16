@@ -1,6 +1,6 @@
 name: Bonk
 
-on:
+on: # zizmor: ignore[dangerous-triggers] only owner, member or collaborator comments can start this job.
   issue_comment:
     types: [created]
   pull_request_review_comment:
